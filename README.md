@@ -1,16 +1,49 @@
-# ChatGPT Business e IA generativa aplicada a Finanzas — Prácticas
+# ChatGPT Business e IA generativa aplicada a Finanzas — Materiales para participantes
 
-Repositorio privado de materiales distribuibles para los participantes. El curso se realiza en ChatGPT Business con archivos locales y sin necesidad de GitHub ni instalaciones adicionales.
+Materiales de trabajo del curso. El escenario **HST — Helix Services & Technology** es una empresa ficticia: todas las cifras, contratos y reglas son sintéticos y no representan datos ni políticas de ninguna organización real.
 
-| Práctica | Tema |
+El curso se realiza en **ChatGPT Business** con archivos locales; no necesitas GitHub, Python, Node.js ni ninguna instalación adicional para completar las prácticas P00–P05.
+
+## Contenido
+
+| Directorio | Qué contiene |
 |---|---|
-| P00 | Entorno y selección de herramientas |
-| P01 | Control financiero y cierre |
-| P02 | Operaciones financieras |
-| P03 | Contratos y adjudicaciones |
-| P04 | Forecast y rentabilidad |
-| P05 | Automatización y reporting |
+| [`enunciados/`](enunciados/) | Enunciados de las prácticas P00–P05 (guía de cada carpeta del ZIP) |
+| [`soluciones/`](soluciones/) | Soluciones detalladas P00–P05 y demostraciones complementarias D01–D03, para repasar cada práctica después del curso |
 
-Los datasets sintéticos, diccionario, reglas, guías y recursos se incorporarán tras su validación. No incluir soluciones privadas, catálogo de anomalías ni datos corporativos. Distribución prevista mediante ZIP versionado.
+## Descargas — release [v1.0.0](https://github.com/pacosepulveda/chatgpt-business-finance-labs/releases/tag/v1.0.0)
 
-Estado: inicialización; aún no hay prácticas disponibles.
+| Fichero | Contenido |
+|---|---|
+| `HST-Laboratorios.zip` | Todos los archivos de trabajo: datos-base, P00–P05 (libros, reglas, lotes, contratos) y recursos |
+| `HST-Soluciones.zip` | Soluciones en Markdown y PDF individual por documento, con manifiesto `SHA256SUMS.txt` propio |
+| `SHA256SUMS.txt` | Huellas SHA-256 de los dos ZIP anteriores |
+
+### Verificación de integridad
+
+Tras descargar, calcula las huellas y compáralas con `SHA256SUMS.txt`:
+
+```bash
+sha256sum HST-Laboratorios.zip HST-Soluciones.zip
+```
+
+Los valores deben coincidir exactamente con los publicados. Además, dentro de `HST-Laboratorios.zip` hay un `SHA256SUMS.txt` con las huellas de sus 53 archivos internos, por si quieres verificar los ficheros individuales tras descomprimir.
+
+## Cómo empezar
+
+1. Descarga `HST-Laboratorios.zip` de la release y descomprímelo una sola vez en una carpeta local.
+2. Lee [`enunciados/README.md`](enunciados/README.md) y sigue P00 en orden: cada práctica indica qué archivos usar y qué comprobar.
+3. Si una práctica no te sale o quieres repasarla semanas después del curso, usa la solución correspondiente en [`soluciones/`](soluciones/): cada una incluye objetivos, archivos con sus rutas exactas, prompts completos, resultados esperados, comprobaciones, errores conocidos y aplicación profesional.
+4. Necesitarás una cuenta de **ChatGPT Business** con análisis de archivos y exportación de Excel habilitados.
+
+## Reglas de seguridad
+
+- HST es ficticio: **no introduzcas datos reales** de tu empresa en ChatGPT durante estos repasos.
+- ChatGPT prepara borradores; la certificación de cierres, la aprobación de pagos y cualquier decisión financiera **siempre corresponden a una persona responsable**.
+- No compartas los materiales fuera de tu organización sin autorización.
+
+## Estado y versiones
+
+- **v1.0.0** — publicación inicial: enunciados P00–P05, soluciones P00–P05 y D01–D03, paquetes `HST-Laboratorios.zip` y `HST-Soluciones.zip`.
+- Futuras incorporaciones previstas en este mismo repositorio: presentación PDF del curso y material de ChatGPT para Excel.
+- Versión de los datos docentes: HST-0.1.0 (extensiones P01-ext.1, P02-ext.1, P04-ext.1, P05-ext.1; skill de reporting 1.0.0-rc1).
