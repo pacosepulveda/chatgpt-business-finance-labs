@@ -10,6 +10,17 @@ El curso se realiza en **ChatGPT Business** con archivos locales; no necesitas G
 |---|---|
 | [`enunciados/`](enunciados/) | Enunciados de las prácticas P00–P05 (guía de cada carpeta del ZIP) |
 | [`soluciones/`](soluciones/) | Soluciones detalladas P00–P05 y demostraciones complementarias D01–D03, para repasar cada práctica después del curso |
+| [`recursos/prompt-engineering-finanzas/`](recursos/prompt-engineering-finanzas/) | Guía profesional, chuleta de consulta rápida y plantillas de prompts adaptables a procesos financieros |
+
+## Prompt engineering para Finanzas
+
+Recursos complementarios independientes de los laboratorios:
+
+- [Guía completa de diseño, depuración y validación de prompts](recursos/prompt-engineering-finanzas/guia-prompt-engineering-finanzas.md)
+- [Chuleta de consulta rápida](recursos/prompt-engineering-finanzas/chuleta-prompts-finanzas.md)
+- [20 plantillas reutilizables en Markdown](recursos/prompt-engineering-finanzas/plantillas-prompts-finanzas.md)
+
+Los recursos son material metodológico general, no reglas corporativas ni sustitutos de revisión humana. Se publican en el repositorio sin modificar los ZIP de la release.
 
 ## Descargas — release [v1.0.0](https://github.com/pacosepulveda/chatgpt-business-finance-labs/releases/tag/v1.0.0)
 
