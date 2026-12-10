@@ -8,7 +8,7 @@ El curso se realiza en **ChatGPT Business** con archivos locales; no necesitas G
 
 | Directorio | Qué contiene |
 |---|---|
-| [`enunciados/`](enunciados/) | Enunciados de las prácticas P00–P05 (guía de cada carpeta del ZIP) |
+| [`enunciados/`](enunciados/) | Enunciados ampliados P00–P05: contexto, objetivos, archivos, retos, entregables y criterios de aceptación |
 | [`soluciones/`](soluciones/) | Soluciones detalladas P00–P05 y demostraciones complementarias D01–D03, para repasar cada práctica después del curso |
 | [`recursos/prompt-engineering-finanzas/`](recursos/prompt-engineering-finanzas/) | Guía profesional, chuleta de consulta rápida y plantillas de prompts adaptables a procesos financieros |
 
@@ -43,7 +43,7 @@ Los valores deben coincidir exactamente con los publicados. Además, dentro de `
 ## Cómo empezar
 
 1. Descarga `HST-Laboratorios.zip` de la release y descomprímelo una sola vez en una carpeta local.
-2. Lee [`enunciados/README.md`](enunciados/README.md) y sigue P00 en orden: cada práctica indica qué archivos usar y qué comprobar.
+2. Lee [`enunciados/README.md`](enunciados/README.md) y sigue P00 en orden: los enunciados ampliados del repositorio son la guía principal de trabajo autónomo; los LEEME breves del ZIP siguen siendo compatibles.
 3. Si una práctica no te sale o quieres repasarla semanas después del curso, usa la solución correspondiente en [`soluciones/`](soluciones/): cada una incluye objetivos, archivos con sus rutas exactas, prompts completos, resultados esperados, comprobaciones, errores conocidos y aplicación profesional.
 4. Necesitarás una cuenta de **ChatGPT Business** con análisis de archivos y exportación de Excel habilitados.
 
@@ -56,5 +56,6 @@ Los valores deben coincidir exactamente con los publicados. Además, dentro de `
 ## Estado y versiones
 
 - **v1.0.0** — publicación inicial: enunciados P00–P05, soluciones P00–P05 y D01–D03, paquetes `HST-Laboratorios.zip` y `HST-Soluciones.zip`.
+- **Enunciados ampliados (diciembre 2026)** — metodología activa y recursos de prompt engineering en el repositorio; ZIP y soluciones de v1.0.0 sin cambios.
 - Futuras incorporaciones previstas en este mismo repositorio: presentación PDF del curso y material de ChatGPT para Excel.
 - Versión de los datos docentes: HST-0.1.0 (extensiones P01-ext.1, P02-ext.1, P04-ext.1, P05-ext.1; skill de reporting 1.0.0-rc1).
