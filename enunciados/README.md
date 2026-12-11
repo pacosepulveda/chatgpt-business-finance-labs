@@ -29,6 +29,13 @@ Material docente. Helix Services & Technology (HST) es una empresa ficticia: cif
 
 El objetivo no es copiar un prompt que ya contiene la solución, sino aprender a definir contexto, fuentes, reglas, método, entregable, validación y restricciones.
 
+## Recursos para definir y validar reglas financieras
+
+- [Ingeniería de reglas financieras: guía, chuleta y plantillas](../recursos/ingenieria-reglas-financieras/README.md).
+- [Catálogo de 50 reglas ilustrativas](../recursos/ingenieria-reglas-financieras/catalogo-reglas-financieras.md).
+- [Validación y regresión](../recursos/ingenieria-reglas-financieras/guia-validacion-reglas.md).
+- [Ejemplo P02 estructurado](../recursos/ingenieria-reglas-financieras/ejemplo-p02-reglas-estructuradas.md): lectura complementaria; usa las reglas originales del ZIP en la práctica.
+
 ## Uso de los archivos y evidencias
 
 - `datos-base/` contiene los cinco originales compartidos; no los modifiques. Las variantes diagnósticas sustituyen únicamente los libros indicados.
